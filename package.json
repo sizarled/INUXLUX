@@ -1,0 +1,1 @@
+{"name":"inuxlux-netlify","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"@netlify/blobs":"11.1.15"}}

@@ -1,0 +1,33 @@
+<!doctype html><html lang="ar-MA" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سلة المشتريات | INUXLUX</title><link rel="stylesheet" href="style.css">
+<header><div class="wrap row"><a href="index.html" class="brand"><i></i><b dir="ltr">INUX<span>LUX</span></b></a><nav><a href="index.html">الرئيسية</a><a href="index.html#shop">المنتجات</a><a href="index.html#prices">أثمنة الجملة</a><a href="index.html#gallery">المعرض</a><a href="index.html#faq">الأسئلة الشائعة</a></nav><div class="row"><a class="phone" title="اتصل للاستفسار" href="tel:+212638710661" dir="ltr"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 6 2v4q0 3-6 1Q4 17 2 6q0-3 2-3Z"/></svg> 0638710661</a><button class="cart" onclick="openCart()" aria-label="سلة المشتريات"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h3l3 13h11l3-10H6M10 20a1 1 0 1 1-2 0a1 1 0 1 1 2 0M20 20a1 1 0 1 1-2 0a1 1 0 1 1 2 0"/></svg> <b id="count">0</b></button><button id="menu" aria-label="القائمة" onclick="document.querySelector('nav').classList.toggle('show')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div></header>
+<main id="basket" class="wrap" data-mode="protected">
+<div class="row cartHeading"><h1>سلة المشتريات</h1><a href="index.html#shop">متابعة التسوّق</a></div>
+
+<div id="emptyCart" class="sheet" hidden><h2>السلة خاوية</h2><p>اختار الغطاء والقياس المناسبين للسخّان ديالك.</p><a class="btn" href="index.html#shop">تصفّح المنتجات</a></div>
+<div id="cartGrid"><div class="cartBody">
+<section class="sheet"><h3>المنتجات</h3><div id="lines"></div><div id="deal"></div></section>
+<section class="sheet" id="paymentSection"><h3>طريقة الدفع</h3>
+<div class="payOptions">
+<label><input type="radio" name="payMethod" value="cash" checked><div>الدفع نقداً عند الاستلام<small>خلّص المبلغ كامل ملي توصلك الطلبية.</small></div></label>
+<label><input type="radio" name="payMethod" value="bank"><div>تحويل بنكي مسبق<small>سجّل الطلبية أولاً، ومن بعد حوّل المبلغ قبل الشحن.</small></div></label>
+</div>
+<div id="bankInfo" hidden>
+<div class="row"><b>معلومات التحويل البنكي</b><strong id="transferAmount"></strong></div>
+<dl dir="ltr">
+<dt>Titulaire</dt><dd>EL RADI EL MEHDI</dd>
+<dt>RIB</dt><dd>230 780 2856389211020800 35</dd>
+<dt>IBAN</dt><dd>MA64 2307 8028 5638 9211 0208 0035</dd>
+<dt>Code SWIFT</dt><dd>CIHMMAMC</dd>
+</dl>
+<small>اختيار التحويل ما كيخصمش الفلوس من حسابك. من بعد تسجيل الطلبية، دير التحويل بنفسك وكتب رقم الطلب فمرجع التحويل. كنأكدو الأداء بعد التحقق من التوصّل بالمبلغ.</small>
+</div></section>
+<section class="sheet" id="shipping">
+<form id="checkout" onsubmit="return false">
+<h3>معلومات التوصيل</h3>
+<input id="client" required placeholder="الاسم الكامل" aria-label="الاسم الكامل" autocomplete="name" pattern=".*\S.*" maxlength="80">
+<input id="mobile" required type="tel" placeholder="رقم الهاتف" aria-label="رقم الهاتف" autocomplete="tel" maxlength="22">
+<input id="city" required placeholder="المدينة" aria-label="المدينة" autocomplete="address-level2" pattern=".*\S.*" maxlength="60">
+<input id="address" required placeholder="العنوان الكامل" aria-label="العنوان الكامل" autocomplete="street-address" pattern=".*\S.*" maxlength="180">
+</form></section></div><aside class="sheet orderSide"><h3>ملخّص الطلبية</h3><div id="totals" aria-live="polite"></div><div id="payLabel"></div><button type="submit" class="send" form="checkout" disabled>تأكيد الطلبية</button><div id="receipt" role="alert"></div><small>من بعد التسجيل غادي يبان ليك رقم الطلب وملخّص الشراء. الهاتف وواتساب للاستفسار فقط.</small></aside></div></main><footer><div class="wrap row"><a href="index.html" class="brand"><i></i><b dir="ltr">INUX<span>LUX</span></b></a><a href="tel:+212638710661" dir="ltr"><b dir="rtl">للاستفسار</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 6 2v4q0 3-6 1Q4 17 2 6q0-3 2-3Z"/></svg> 0638710661</a><a href="https://wa.me/212638710661" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1-5a10 10 0 1 1 4 4ZM8 7q0 8 9 9l.5-2-3-1-1 1-3-3 1-1-1-3Z"/></svg> واتساب للاستفسار</a></div></footer>
+<dialog id="media"><button class="close" aria-label="إغلاق" onclick="this.parentNode.close()">×</button><div></div></dialog>
+<!--CONFIRMATION--><script src="config.js"></script><script src="pricing.js"></script><script src="app.js"></script><script src="api.js"></script><script src="cart.js"></script></html>

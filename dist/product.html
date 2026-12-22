@@ -1,0 +1,27 @@
+<!doctype html><html lang="ar-MA" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تفاصيل الغطاء | INUXLUX</title><link rel="stylesheet" href="style.css">
+<header><div class="wrap row"><a href="index.html" class="brand"><i></i><b dir="ltr">INUX<span>LUX</span></b></a><nav><a href="index.html">الرئيسية</a><a href="index.html#shop">المنتجات</a><a href="index.html#prices">أثمنة الجملة</a><a href="index.html#gallery">المعرض</a><a href="index.html#faq">الأسئلة الشائعة</a></nav><div class="row"><a class="phone" title="اتصل للاستفسار" href="tel:+212638710661" dir="ltr"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 6 2v4q0 3-6 1Q4 17 2 6q0-3 2-3Z"/></svg> 0638710661</a><button class="cart" onclick="openCart()" aria-label="سلة المشتريات"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h3l3 13h11l3-10H6M10 20a1 1 0 1 1-2 0a1 1 0 1 1 2 0M20 20a1 1 0 1 1-2 0a1 1 0 1 1 2 0"/></svg> <b id="count">0</b></button><button id="menu" aria-label="القائمة" onclick="document.querySelector('nav').classList.toggle('show')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div></header>
+<main id="product" class="wrap">
+<a href="index.html#shop" class="back">كل المنتجات</a>
+<div class="detailGrid"><section><div id="stage"></div><h3 class="galleryLabel">الغطاء بعد التركيب</h3><div id="real"></div><small>اضغط على الصورة باش تكبّرها. الصور للتوضيح، والطلب كيشمل الغطاء فقط.</small></section>
+<section id="options">
+<small>INUXLUX   /   أغطية السخّان</small><h1 id="productTitle"></h1>
+<a id="score" href="#ratings">تقييمات المشترين</a>
+<p id="description"></p>
+<h3>نوع المعدن</h3><div id="metal" class="choices"></div>
+<h3>سعة السخّان</h3><div id="litres" class="choices"></div>
+<div class="tierBox" id="tierBox">
+<div class="tierLine"><strong id="tier" role="status"></strong><bdi id="tierCount" aria-hidden="true"></bdi></div>
+<div class="tierTrack" aria-hidden="true"><div id="tierFill"></div></div>
+</div>
+<div class="row amount"><div><strong id="unit"></strong><small>للقطعة مع التوصيل</small></div><div class="step"><button id="down" aria-label="نقص الكمية">−</button><input type="number" id="amount" aria-label="الكمية" value="1" min="1" max="99999"><button id="up" aria-label="زيد الكمية">+</button></div></div>
+<div id="saving" aria-live="polite"></div><div class="row grand"><div id="sumLabel">المجموع</div> <b id="pay"></b></div>
+<button id="purchase">أضف للسلة</button><small>التوصيل حتى لباب الدار أو المحل فجميع المدن المغربية.</small></section></div>
+<section id="ratings"><h2>تقييمات المشترين</h2><div class="ratingGrid"><div><div id="summary"></div><div id="comments"></div></div>
+<form id="review"><h3>قيّم هاد الغطاء</h3><small>من بعد التسليم، دخل رقم الطلب اللي بان ليك فصفحة الشكر. الرقم ما كيبانش للعموم.</small>
+<div id="stars" dir="ltr"></div>
+<input required id="alias" placeholder="الاسم اللي غادي يبان" aria-label="الاسم المعروض" maxlength="32">
+<label for="reviewOrder">رقم الطلب</label><input required id="reviewOrder" placeholder="IX-XXXXXXXXXXXX" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="feedback" maxlength="40">
+<textarea id="comment" placeholder="كيفاش كانت تجربتك مع الغطاء؟" aria-label="تعليقك" required maxlength="600"></textarea>
+<button>إرسال التقييم</button><p id="feedback" role="status"></p></form></div></section></main><footer><div class="wrap row"><a href="index.html" class="brand"><i></i><b dir="ltr">INUX<span>LUX</span></b></a><a href="tel:+212638710661" dir="ltr"><b dir="rtl">للاستفسار</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 6 2v4q0 3-6 1Q4 17 2 6q0-3 2-3Z"/></svg> 0638710661</a><a href="https://wa.me/212638710661" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1-5a10 10 0 1 1 4 4ZM8 7q0 8 9 9l.5-2-3-1-1 1-3-3 1-1-1-3Z"/></svg> واتساب للاستفسار</a></div></footer>
+<dialog id="media"><button class="close" aria-label="إغلاق" onclick="this.parentNode.close()">×</button><div></div></dialog>
+<!--CONFIRMATION--><script src="config.js"></script><script src="pricing.js"></script><script src="app.js"></script><script src="views.js"></script><script src="api.js"></script><script src="product.js"></script></html>
